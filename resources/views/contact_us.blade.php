@@ -1,173 +1,19 @@
 @extends('layout')
-
 @section('content')
-
-        <!--====== Start Breadcrumb Section ======-->
-        <section class="page-banner light-red-bg p-r z-1 bg_cover" style="background-image: url(assets/images/bg/page-bg-1.jpg);">
-            <div class="container">
-                <div class="row justify-content-center">
-                    <div class="col-lg-10">
-                        <div class="page-banner-content text-center wow fadeInDown">
-                            <h1 class="page-title">Contact</h1>
-                            <ul class="breadcrumb-link text-white">
-                                <li><a href="index.html">Home</a></li>
-                                <li class="active">Contact Us</li>
-                            </ul>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </section><!--====== End Breadcrumb Section ======-->
-        <!--====== Start Contact Section ======-->
-        <section class="contact-section pt-130 pb-130">
-            <div class="container">
-                <div class="contact-info-wrapper pt-70 pb-30 wow fadeInUp">
-                    <div class="row justify-content-center">
-                        <div class="col-xl-6 col-lg-10">
-                            <div class="section-title text-center mb-50">
-                                <span class="sub-title">Contact Us</span>
-                                <h2>Get In Touch For More Info</h2>
-                            </div>
-                        </div>
-                    </div>
-                    <div class="row justify-content-center">
-                        <div class="col-lg-4 col-md-6 col-sm-12">
-                            <div class="single-info-box mb-40">
-                                <div class="icon">
-                                    <img src="assets/images/icon/icon-7.png" alt="icon">
-                                </div>
-                                <div class="info">
-                                    <span class="title">Location</span>
-                                    <p>Jafro foods limited Unit 38c , Globe industrial estate Rectory road grays RM17 6ST</p>
-                                </div>
-                            </div>
-                        </div>
-                        <div class="col-lg-4 col-md-6 col-sm-12">
-                            <div class="single-info-box mb-40">
-                                <div class="icon">
-                                    <img src="assets/images/icon/icon-8.png" alt="icon">
-                                </div>
-                                <div class="info">
-                                    <span class="title">Email Address</span>
-                                    <p><a href="https://webtend.site/cdn-cgi/l/email-protection#2a595f5a5a45585e6a4d474b434604494547"><span class="__cf_email__" data-cfemail="c3b0b6b3b3acb1b783a4aea2aaafeda0acae">support@jafrofoodsltd.co.uk</span></a></p>
-                                    <p><a href="https://webtend.site/cdn-cgi/l/email-protection#fa9995948e9b998e9c95959ed4949f8e"></a></p>
-                                </div>
-                            </div>
-                        </div>
-                        <div class="col-lg-4 col-md-6 col-sm-12">
-                            <div class="single-info-box mb-40">
-                                <div class="icon">
-                                    <img src="assets/images/icon/icon-9.png" alt="icon">
-                                </div>
-                                <div class="info">
-                                    <span class="title">Contact Us</span>
-                                    <p>Mobile :<a href="tel:+000(123)4589">+44 78 3813 1031</a></p>
-
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-                <div class="contact-wrapper-one mt-80 pt-70 pb-80 wow fadeInUp">
-                    <div class="row justify-content-center">
-                        <div class="col-xl-6 col-lg-12">
-                            <div class="section-title text-center mb-60">
-                                <span class="sub-title">Consultation</span>
-                                <h2>Send Us Message</h2>
-                            </div>
-                        </div>
-                    </div>
-                    <div class="row">
-                        <div class="col-lg-12">
-                            <form class="contact-form-one">
-                                <div class="row justify-content-center">
-                                    <div class="col-lg-6">
-                                        <div class="form_group">
-                                            <input type="text" class="form_control" placeholder="Name" name="name" required>
-                                        </div>
-                                    </div>
-                                    <div class="col-lg-6">
-                                        <div class="form_group">
-                                            <input type="text" class="form_control" placeholder="Phone Number" name="phone" required>
-                                        </div>
-                                    </div>
-                                    <div class="col-lg-6">
-                                        <div class="form_group">
-                                            <input type="email" class="form_control" placeholder="Email Address" name="email" required>
-                                        </div>
-                                    </div>
-                                    <div class="col-lg-6">
-                                        <div class="form_group">
-                                            <input type="url" class="form_control" placeholder="Website" name="website" required>
-                                        </div>
-                                    </div>
-                                    <div class="col-lg-12">
-                                        <div class="form_group">
-                                            <textarea class="form_control" placeholder="Write Message" name="message"></textarea>
-                                        </div>
-                                    </div>
-                                    <div class="col-lg-6">
-                                        <div class="form_group">
-                                            <button class="main-btn btn-red">Send us message<i class="far fa-arrow-right"></i></button>
-                                        </div>
-                                    </div>
-                                </div>
-                            </form>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </section><!--====== End Contact Section ======-->
-        <!--====== Start Contact Map Section ======-->
-        <section class="contact-page-map wow fadeInUp">
-            <!--=== Map Box ===-->
-            <div class="map-box">
-                <iframe src="https://maps.google.com/maps?q=new%20york&amp;t=&amp;z=13&amp;ie=UTF8&amp;iwloc=&amp;output=embed"></iframe>
-            </div>
-        </section>
-        <!--====== End Contact Map Section ======-->
-        <!--====== Start Partners Section ======-->
-        <section class="partners-section light-red-bg pt-60 pb-60 d-none">
-            <div class="container">
-                <!--=== Partners Slider ===-->
-                <div class="partner-slider-one wow fadeInDown">
-                    <div class="single-partner-item">
-                        <div class="partner-img">
-                            <a href="#"><img src="assets/images/partners/partner-1.png" alt="Partner Image"></a>
-                        </div>
-                    </div>
-                    <div class="single-partner-item">
-                        <div class="partner-img">
-                            <a href="#"><img src="assets/images/partners/partner-2.png" alt="Partner Image"></a>
-                        </div>
-                    </div>
-                    <div class="single-partner-item">
-                        <div class="partner-img">
-                            <a href="#"><img src="assets/images/partners/partner-3.png" alt="Partner Image"></a>
-                        </div>
-                    </div>
-                    <div class="single-partner-item">
-                        <div class="partner-img">
-                            <a href="#"><img src="assets/images/partners/partner-4.png" alt="Partner Image"></a>
-                        </div>
-                    </div>
-                    <div class="single-partner-item">
-                        <div class="partner-img">
-                            <a href="#"><img src="assets/images/partners/partner-5.png" alt="Partner Image"></a>
-                        </div>
-                    </div>
-                    <div class="single-partner-item">
-                        <div class="partner-img">
-                            <a href="#"><img src="assets/images/partners/partner-6.png" alt="Partner Image"></a>
-                        </div>
-                    </div>
-                    <div class="single-partner-item">
-                        <div class="partner-img">
-                            <a href="#"><img src="assets/images/partners/partner-4.png" alt="Partner Image"></a>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </section><!--====== End Partners Section ======-->
-
+<section class="inner-hero inner-hero--contact"><div class="container"><span class="eyebrow eyebrow--light">Talk to Jafro</span><h1>Start a productive<br>trade conversation.</h1><p>Tell us what you need, where you operate and the products or volumes you are considering.</p></div></section>
+<section class="section-space contact-section"><div class="container"><div class="row g-5">
+    <div class="col-lg-5"><span class="eyebrow">Choose the right channel</span><h2 class="section-heading">How can we help?</h2><p class="lead-copy">Use the trade form for wholesale, distribution, export and foodservice enquiries. Consumers can also contact the team with a product or batch question.</p><div class="contact-options"><a href="tel:+447838131031"><i data-lucide="phone"></i><span><small>Call</small><strong>+44 78 3813 1031</strong></span></a><a href="mailto:support@jafrofoodsltd.co.uk"><i data-lucide="mail"></i><span><small>Email</small><strong>support@jafrofoodsltd.co.uk</strong></span></a><a href="https://wa.me/447838131031" target="_blank" rel="noopener"><i data-lucide="message-circle"></i><span><small>WhatsApp</small><strong>Chat with the team</strong></span></a></div><div class="contact-photo"><img src="{{ asset('assets/images/editorial/jafro-warehouse.jpg') }}" alt="Workers handling a package in a warehouse"><span>Illustrative warehouse photography - Tiger Lily / Pexels</span></div></div>
+    <div class="col-lg-7"><div class="enquiry-panel">
+        @if(session('success'))<div class="form-success"><i data-lucide="circle-check-big"></i>{{ session('success') }}</div>@endif
+        @if($errors->any())<div class="form-errors"><strong>Please check the highlighted information.</strong><ul>@foreach($errors->all() as $error)<li>{{ $error }}</li>@endforeach</ul></div>@endif
+        <span class="eyebrow">Trade enquiry form</span><h2>Tell us about your requirement.</h2>
+        <form method="POST" action="{{ route('trade-enquiries.store') }}" class="trade-form">@csrf
+            <input type="text" name="website" value="" tabindex="-1" autocomplete="off" class="hp-field" aria-hidden="true">
+            <input type="hidden" name="started_at" value="{{ now()->timestamp }}">
+            <div class="form-grid"><div class="form-field"><label for="contact_name">Your name *</label><input id="contact_name" name="contact_name" value="{{ old('contact_name') }}" required></div><div class="form-field"><label for="company_name">Company</label><input id="company_name" name="company_name" value="{{ old('company_name') }}"></div><div class="form-field"><label for="email">Email *</label><input id="email" name="email" type="email" value="{{ old('email') }}" required></div><div class="form-field"><label for="phone">Telephone</label><input id="phone" name="phone" value="{{ old('phone') }}"></div><div class="form-field"><label for="business_type">Business type *</label><select id="business_type" name="business_type" required><option value="">Select one</option>@foreach(['retailer'=>'Retailer','wholesaler'=>'Wholesaler','distributor'=>'Distributor','export'=>'Export buyer','foodservice'=>'Foodservice','other'=>'Other'] as $value=>$label)<option value="{{ $value }}" @if(old('business_type')===$value) selected @endif>{{ $label }}</option>@endforeach</select></div><div class="form-field"><label for="country">Country / market</label><input id="country" name="country" value="{{ old('country') }}"></div><div class="form-field form-field--full"><label for="products">Products of interest</label><input id="products" name="products" value="{{ old('products', request('product')) }}" placeholder="e.g. Original and Coconut Chin-Chin"></div><div class="form-field form-field--full"><label for="expected_volume">Expected volume or frequency</label><input id="expected_volume" name="expected_volume" value="{{ old('expected_volume') }}" placeholder="e.g. cases per month, pallets or trial order"></div><div class="form-field form-field--full"><label for="message">How can we help? *</label><textarea id="message" name="message" rows="6" required>{{ old('message') }}</textarea></div></div>
+            <div class="form-submit"><p><i data-lucide="lock-keyhole"></i> Your information will only be used to respond to this enquiry.</p><button class="btn btn-jafro" type="submit">Send trade enquiry <i data-lucide="send"></i></button></div>
+        </form>
+    </div></div>
+</div></div></section>
+<section class="locations-contact"><div class="container"><div class="row g-4"><div class="col-md-6"><div class="contact-location"><i data-lucide="map-pin"></i><span><small>Grays</small><strong>Unit 38C, Globe Industrial Estate</strong><p>Rectory Road, Grays, RM17 6SU</p></span></div></div><div class="col-md-6"><div class="contact-location"><i data-lucide="map-pin"></i><span><small>Manchester</small><strong>Unit 4, Harcourt Industrial Estate</strong><p>Walkden, Manchester, M28 3GN</p></span></div></div></div></div></section>
 @endsection

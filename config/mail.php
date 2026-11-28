@@ -2,6 +2,8 @@
 
 return [
 
+    'trade_enquiry_to' => env('TRADE_ENQUIRY_EMAIL'),
+
     /*
     |--------------------------------------------------------------------------
     | Default Mailer

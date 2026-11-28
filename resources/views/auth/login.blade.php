@@ -1,0 +1,5 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Jafro Administration</title><link rel="stylesheet" href="{{ asset('assets/css/jafro-admin.css') }}"></head><body class="login-page">
+<main class="login-card"><a href="{{ url('/') }}"><img src="{{ asset('assets/images/logo/logo-blac.png') }}" alt="Jafro Foods"></a><span class="admin-kicker">Secure administration</span><h1>Welcome back.</h1><p>Sign in to manage products and trade enquiries.</p>
+@if($errors->any())<div class="admin-alert admin-alert--error">{{ $errors->first() }}</div>@endif
+<form method="POST" action="{{ route('login.store') }}">@csrf<label>Email<input type="email" name="email" value="{{ old('email') }}" required autofocus autocomplete="username"></label><label>Password<input type="password" name="password" required autocomplete="current-password"></label><label class="remember"><input type="checkbox" name="remember" value="1"> Keep me signed in</label><button type="submit">Sign in</button></form><a class="back-link" href="{{ url('/') }}">Back to public website</a></main>
+</body></html>

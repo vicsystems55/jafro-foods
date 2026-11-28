@@ -1,0 +1,7 @@
+@extends('admin.layout')
+@section('title','Dashboard')
+@section('content')
+<div class="admin-heading"><div><span>Overview</span><h1>Operations inbox</h1><p>Products and website enquiries at a glance.</p></div><a class="admin-button" href="{{ route('admin.products.create') }}">Add product</a></div>
+<div class="admin-stats"><div><span>Active products</span><strong>{{ $activeProducts }}</strong></div><div><span>New enquiries</span><strong>{{ $newEnquiries }}</strong></div><div><span>Total enquiries</span><strong>{{ $totalEnquiries }}</strong></div></div>
+<section class="admin-panel"><div class="panel-header"><div><span>Latest activity</span><h2>Recent trade enquiries</h2></div><a href="{{ route('admin.enquiries.index') }}">View all</a></div><div class="table-wrap"><table><thead><tr><th>Contact</th><th>Business</th><th>Status</th><th>Received</th><th></th></tr></thead><tbody>@forelse($recentEnquiries as $enquiry)<tr><td><strong>{{ $enquiry->contact_name }}</strong><small>{{ $enquiry->email }}</small></td><td>{{ ucfirst($enquiry->business_type) }}</td><td><span class="status status--{{ $enquiry->status }}">{{ ucfirst($enquiry->status) }}</span></td><td>{{ $enquiry->created_at->format('d M Y, H:i') }}</td><td><a href="{{ route('admin.enquiries.show',$enquiry) }}">Open</a></td></tr>@empty<tr><td colspan="5" class="empty-row">No enquiries yet.</td></tr>@endforelse</tbody></table></div></section>
+@endsection
